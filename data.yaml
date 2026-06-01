@@ -1,0 +1,11 @@
+train: Train.txt
+val: Train.txt
+
+nc: 4
+
+names:
+  0: Cable Tip
+  1: Socket 1
+  2: Socket 2
+  3: Socket 3
+path: /home/ali/Desktop/Projects/ws_aic/src/aic/the_team_policy/training
